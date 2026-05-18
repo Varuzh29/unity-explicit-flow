@@ -46,6 +46,22 @@ result.Match(
 );
 ```
 
+## Codex Skill
+
+This repository includes a Codex skill for agents that help Unity projects consume Explicit Flow:
+
+```text
+ai-agents/codex/explicit-flow-unity
+```
+
+Use it when asking Codex to install the package, refactor Unity C# code from `null`/sentinel/exception-heavy flow to `Option<T>` or `Result<TValue, TError>`, or explain package usage.
+
+Example prompt:
+
+```text
+Use $explicit-flow-unity to install and apply Explicit Flow in this Unity project.
+```
+
 ## Development
 
 Open `Explicit flow` in Unity `6000.3.7f1` or newer compatible Unity 6 editor for repository development. The package source lives at `Explicit flow/Packages/com.varuzh.explicit-flow`.
