@@ -1,0 +1,14 @@
+{
+    "name": "Varuzh.ExplicitFlow",
+    "rootNamespace": "Varuzh.ExplicitFlow",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

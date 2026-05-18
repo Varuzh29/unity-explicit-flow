@@ -1,2 +1,51 @@
 # unity-explicit-flow
-Rust-like Option&lt;T> and Result&lt;T, E> for Unity with explicit control flow and UnityEngine.Object null handling.
+
+Rust-like `Option<T>` and `Result<TValue, TError>` for Unity with explicit control flow and `UnityEngine.Object` null handling.
+
+The repository contains a Unity Package Manager package embedded in the dev project at:
+
+```text
+Explicit flow/Packages/com.varuzh.explicit-flow
+```
+
+`Explicit flow` is the Unity dev/test project. The package is embedded there so Unity treats it as mutable source during development.
+
+The package supports Unity 2019.4 LTS and newer.
+
+## Installation
+
+1. Open Unity Package Manager.
+2. Select **Add package from git URL**.
+3. Enter:
+
+```text
+https://github.com/Varuzh29/unity-explicit-flow.git?path=Explicit%20flow/Packages/com.varuzh.explicit-flow
+```
+
+## Quick Example
+
+```csharp
+using Varuzh.ExplicitFlow;
+
+Option<string> name = playerName.AsOption();
+
+var displayName = name
+    .Where(value => value.Length > 0)
+    .Map(value => value.Trim())
+    .UnwrapOr("Player");
+```
+
+```csharp
+Result<int, string> result = int.TryParse(rawScore, out var score)
+    ? Result<int, string>.Ok(score)
+    : Result<int, string>.Err("Invalid score");
+
+result.Match(
+    ok: value => Debug.Log(value),
+    err: error => Debug.LogWarning(error)
+);
+```
+
+## Development
+
+Open `Explicit flow` in Unity `6000.3.7f1` or newer compatible Unity 6 editor for repository development. The package source lives at `Explicit flow/Packages/com.varuzh.explicit-flow`.

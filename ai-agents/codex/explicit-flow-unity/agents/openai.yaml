@@ -1,0 +1,4 @@
+interface:
+  display_name: "Explicit Flow Unity"
+  short_description: "Apply Explicit Flow in Unity projects"
+  default_prompt: "Use $explicit-flow-unity to install and apply Explicit Flow in this Unity project."

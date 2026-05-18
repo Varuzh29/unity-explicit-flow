@@ -1,0 +1,19 @@
+{
+    "name": "Varuzh.ExplicitFlow.Tests",
+    "rootNamespace": "Varuzh.ExplicitFlow.Tests",
+    "references": [
+        "GUID:d103785bf8b09914297ca2926c8dd16a",
+        "GUID:0acc523941302664db1f4e527237feb3"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
